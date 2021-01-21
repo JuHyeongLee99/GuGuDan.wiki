@@ -30,12 +30,17 @@
 > 정수형 변수를 입력받아 변수 number에 대입    _**scanner의 nextInt()메서드 사용**_
 import java.util.Scanner; // import해서 Scanner클래스 사용
 
->  * public class FourFive {
-> > *  public static void main(String[] args) {
-* System.out.println("구구단 중 출력할 단은? : ");
-* Scanner scanner = new Scanner(System.in);  //JDK애서 제공하는 Scanner클래스
-* int number = scanner.nextInt();            //number는 사용자가 입혁한 값을 받는 변수 
-* System.out.println("number : " + number);
+ public class FourFive {  
+
+ public static void main(String[] args) { 
+ 
+ System.out.println("구구단 중 출력할 단은? : "); 
+ 
+ Scanner scanner = new Scanner(System.in);  //JDK애서 제공하는 Scanner클래스  
+
+ int number = scanner.nextInt();            //number는 사용자가 입혁한 값을 받는 변수  
+  
+System.out.println("number : " + number);  
 
 
 
