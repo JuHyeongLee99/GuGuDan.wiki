@@ -50,6 +50,11 @@ public class FourFive {
 1. System.out.println("*** 7단 ***");  
 		for(int j = 1; j < 10; j++) {  
 			System.out.println(7*j); 
+# 배열Array
+* 크기가 같은 여러개의 데이터를 저장할 수 있는 자료구조.
+* 내가 원하는 만큼의 크기가 같은 서랍이 만들어진다.
+* 서랍의 번호는 '0'부터 시작한다.
+* int[] num = new int[10]
 
 
 
