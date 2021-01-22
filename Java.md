@@ -38,6 +38,18 @@ public class FourFive {
 	  	Scanner scanner = new Scanner(System.in);  //JDK애서 제공하는 Scanner클래스  
 		int number = scanner.nextInt();            //number는 사용자가 입혁한 값을 받는 변수   
 		System.out.println("number : " + number);
+# 반복문
+* while문
+1. System.out.println("*** 6단 ***");  
+		int i = 1;  
+		while(i < 10) {  
+			int result = 6*i;  
+			System.out.println(result);  
+			i++;
+* for문
+1. System.out.println("*** 7단 ***");  
+		for(int j = 1; j < 10; j++) {  
+			System.out.println(7*j); 
 
 
 
