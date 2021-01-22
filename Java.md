@@ -19,7 +19,7 @@
 * String
 > 문자형
 
-# 사용자에게 숫자를 입력받는 방법
+# 입력문
 
 * JDK에서 제공하는 **Scanner**클래스를 _import문_ 을 이용해 상속하여 사용
 * import java.util.Scanner;
